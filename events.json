@@ -1,179 +1,6 @@
 {
-  "checkedAt": "2026-11-23",
+  "checkedAt": "2026-11-30",
   "events": [
-    {
-      "id": "den-haag-2026-11-25-eetcafe-bij-coc-haaglanden",
-      "city": "Den Haag",
-      "date": "2026-11-25",
-      "start": "16:00",
-      "end": "21:00",
-      "title": "Eetcafé bij COC Haaglanden",
-      "venue": "COC Haaglanden",
-      "address": null,
-      "price": null,
-      "tags": [
-        "Eten",
-        "Borrel"
-      ],
-      "description": "Elke woensdag samen eten in het COC.",
-      "descriptionEn": "Shared dinner at the COC every Wednesday.",
-      "url": "https://www.cochaaglanden.nl/event/eetcafe-elke-woensdag-bij-coc-haaglanden-7-4/2026-11-25/",
-      "recurring": true,
-      "confidence": "medium",
-      "community": true,
-      "organizer": "COC Haaglanden"
-    },
-    {
-      "id": "utrecht-2026-11-26-in-gesprek-met-queer-asielzoekers",
-      "city": "Utrecht",
-      "date": "2026-11-26",
-      "start": "20:00",
-      "end": null,
-      "title": "In gesprek met queer asielzoekers",
-      "venue": "De Kargadoor",
-      "address": null,
-      "price": null,
-      "tags": [
-        "Cultuur",
-        "Talk"
-      ],
-      "description": "Avond met queer asielzoekers over moed, angst en opnieuw beginnen.",
-      "descriptionEn": "An evening with queer asylum seekers about courage, fear and starting over.",
-      "url": "https://www.qmeet.nl/in/utrecht/1941/talking-with-queer-asylum-seekers",
-      "recurring": false,
-      "confidence": "high",
-      "community": false
-    },
-    {
-      "id": "utrecht-2026-11-27-roze-eettafel-50plus-coc",
-      "city": "Utrecht",
-      "date": "2026-11-27",
-      "start": "18:00",
-      "end": null,
-      "title": "Roze Eettafel (50Plus COC)",
-      "venue": "Doopsgezinde kerk",
-      "address": "Oudegracht 270",
-      "price": null,
-      "tags": [
-        "Eten",
-        "50+"
-      ],
-      "description": "Samen eten met 50Plus COC Midden-Nederland.",
-      "descriptionEn": "A shared dinner with 50Plus COC Midden-Nederland.",
-      "url": "https://www.cocmiddennederland.nl/events/roze-eettafel-50plus-coc-mnl-2",
-      "recurring": false,
-      "confidence": "high",
-      "community": true,
-      "organizer": "COC Midden-Nederland"
-    },
-    {
-      "id": "den-haag-2026-11-27-queer-vrijdag",
-      "city": "Den Haag",
-      "date": "2026-11-27",
-      "start": "20:00",
-      "end": "23:00",
-      "title": "Queer Vrijdag",
-      "venue": "COC Café",
-      "address": null,
-      "price": null,
-      "tags": [
-        "Borrel",
-        "Chill"
-      ],
-      "description": "Ontspannen vrijdagavond in het COC-café om nieuwe mensen te ontmoeten.",
-      "descriptionEn": "A relaxed Friday evening at the COC café to meet new people.",
-      "url": "https://www.cochaaglanden.nl/event/queer-vrijdag/2026-11-27/",
-      "recurring": true,
-      "confidence": "medium",
-      "community": true,
-      "organizer": "COC Haaglanden"
-    },
-    {
-      "id": "utrecht-2026-11-28-dynamiq-voices-queer-koor",
-      "city": "Utrecht",
-      "date": "2026-11-28",
-      "start": "20:00",
-      "end": null,
-      "title": "DynamiQ Voices: queer koor",
-      "venue": "Stadsschouwburg Utrecht",
-      "address": null,
-      "price": null,
-      "tags": [
-        "Muziek"
-      ],
-      "description": "Jong Utrechts koor met energieke popharmonieën.",
-      "descriptionEn": "Young Utrecht choir with energetic pop harmonies.",
-      "url": "https://www.qmeet.nl/in/utrecht/1667/dynamiq-voices-queer-choir",
-      "recurring": false,
-      "confidence": "high",
-      "community": false
-    },
-    {
-      "id": "leiden-2026-11-28-kenki-krin-krin",
-      "city": "Leiden",
-      "date": "2026-11-28",
-      "start": "20:30",
-      "end": null,
-      "title": "KENKI KRIN KRIN",
-      "venue": "Theater Ins Blau",
-      "address": null,
-      "price": null,
-      "tags": [
-        "Theater",
-        "Dans"
-      ],
-      "description": "Interdisciplinaire voorstelling van maker en performer Cherella Gessel.",
-      "descriptionEn": "Interdisciplinary performance by maker and performer Cherella Gessel.",
-      "url": "https://www.qmeet.nl/in/leiden/1024/kenki-krin-krin",
-      "recurring": false,
-      "confidence": "high",
-      "community": false
-    },
-    {
-      "id": "online-2026-11-29-vallende-sterren-de-podcast-nieuwe-aflevering",
-      "city": "Online",
-      "date": "2026-11-29",
-      "start": null,
-      "end": null,
-      "title": "Vallende Sterren de Podcast: nieuwe aflevering",
-      "venue": "Online",
-      "address": null,
-      "price": null,
-      "tags": [
-        "Podcast",
-        "Online",
-        "Drag"
-      ],
-      "description": "Elke zondag een nieuwe aflevering van de queer podcast van dragqueens Nicky Jakk en Glam from the Dam.",
-      "descriptionEn": "A new episode every Sunday of the queer podcast by drag queens Nicky Jakk and Glam from the Dam.",
-      "url": "https://www.instagram.com/vallendesterrendepodcast/",
-      "recurring": true,
-      "confidence": "medium",
-      "community": false,
-      "organizer": "Vallende Sterren"
-    },
-    {
-      "id": "rotterdam-2026-11-29-sunday-afternoon-salon-50",
-      "city": "Rotterdam",
-      "date": "2026-11-29",
-      "start": "15:00",
-      "end": null,
-      "title": "Sunday Afternoon Salon (50+)",
-      "venue": "COC Rotterdam",
-      "address": null,
-      "price": null,
-      "tags": [
-        "Borrel",
-        "50+"
-      ],
-      "description": "Middag met drankjes, hapjes en een optionele maaltijd voor LHBTQI+ 50-plussers.",
-      "descriptionEn": "Afternoon of drinks, snacks and an optional shared meal for LGBTQI+ people aged 50+.",
-      "url": "https://www.qmeet.nl/in/rotterdam/779/sunday-afternoon-salon",
-      "recurring": false,
-      "confidence": "high",
-      "community": true,
-      "organizer": "COC Rotterdam"
-    },
     {
       "id": "online-2026-12-06-vallende-sterren-de-podcast-nieuwe-aflevering",
       "city": "Online",
@@ -242,6 +69,28 @@
       "confidence": "medium",
       "community": false,
       "organizer": "Vallende Sterren"
+    },
+    {
+      "id": "online-2026-12-27-vallende-sterren-de-podcast-nieuwe-aflevering",
+      "city": "Online",
+      "date": "2026-12-27",
+      "start": null,
+      "end": null,
+      "title": "Vallende Sterren de Podcast: nieuwe aflevering",
+      "venue": "Online",
+      "address": null,
+      "price": null,
+      "tags": [
+        "Podcast",
+        "Online",
+        "Drag"
+      ],
+      "description": "Elke zondag een nieuwe aflevering van de queer podcast van dragqueens Nicky Jakk en Glam from the Dam.",
+      "descriptionEn": "A new episode every Sunday of the queer podcast by drag queens Nicky Jakk and Glam from the Dam.",
+      "url": "https://www.instagram.com/vallendesterrendepodcast/",
+      "recurring": true,
+      "confidence": "medium",
+      "community": false
     }
   ]
 }
