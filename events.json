@@ -1,29 +1,6 @@
 {
-  "checkedAt": "2026-11-30",
+  "checkedAt": "2026-12-07",
   "events": [
-    {
-      "id": "online-2026-12-06-vallende-sterren-de-podcast-nieuwe-aflevering",
-      "city": "Online",
-      "date": "2026-12-06",
-      "start": null,
-      "end": null,
-      "title": "Vallende Sterren de Podcast: nieuwe aflevering",
-      "venue": "Online",
-      "address": null,
-      "price": null,
-      "tags": [
-        "Podcast",
-        "Online",
-        "Drag"
-      ],
-      "description": "Elke zondag een nieuwe aflevering van de queer podcast van dragqueens Nicky Jakk en Glam from the Dam.",
-      "descriptionEn": "A new episode every Sunday of the queer podcast by drag queens Nicky Jakk and Glam from the Dam.",
-      "url": "https://www.instagram.com/vallendesterrendepodcast/",
-      "recurring": true,
-      "confidence": "medium",
-      "community": false,
-      "organizer": "Vallende Sterren"
-    },
     {
       "id": "online-2026-12-13-vallende-sterren-de-podcast-nieuwe-aflevering",
       "city": "Online",
@@ -91,6 +68,29 @@
       "recurring": true,
       "confidence": "medium",
       "community": false
+    },
+    {
+      "id": "online-2027-01-03-vallende-sterren-de-podcast-nieuwe-aflevering",
+      "city": "Online",
+      "date": "2027-01-03",
+      "start": null,
+      "end": null,
+      "title": "Vallende Sterren de Podcast: nieuwe aflevering",
+      "venue": "Online",
+      "address": null,
+      "price": null,
+      "tags": [
+        "Podcast",
+        "Online",
+        "Drag"
+      ],
+      "description": "Elke zondag een nieuwe aflevering van de queer podcast van dragqueens Nicky Jakk en Glam from the Dam.",
+      "descriptionEn": "A new episode every Sunday of the queer podcast by drag queens Nicky Jakk and Glam from the Dam.",
+      "url": "https://www.instagram.com/vallendesterrendepodcast/",
+      "recurring": true,
+      "confidence": "medium",
+      "community": false,
+      "organizer": "Vallende Sterren"
     }
   ]
 }
