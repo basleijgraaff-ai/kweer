@@ -1,622 +1,6 @@
 {
-  "checkedAt": "2026-12-09",
+  "checkedAt": "2026-12-14",
   "events": [
-    {
-      "id": "den-haag-2026-12-09-eetcafe-elke-woensdag-bij-coc-haaglanden",
-      "city": "Den Haag",
-      "date": "2026-12-09",
-      "start": "16:00",
-      "end": "21:00",
-      "title": "Eetcafé – elke woensdag bij COC Haaglanden",
-      "venue": "COC Haaglanden",
-      "address": "Scheveningseveer 7",
-      "price": "€7,50",
-      "tags": [
-        "Eten"
-      ],
-      "description": "Wekelijkse vegetarische community-maaltijd bij COC Haaglanden.",
-      "descriptionEn": "Weekly vegetarian community dinner at COC Haaglanden.",
-      "url": "https://www.cochaaglanden.nl/event/eetcafe-elke-woensdag-bij-coc-haaglanden-7-4/2026-12-09/",
-      "recurring": true,
-      "confidence": "medium",
-      "community": true,
-      "organizer": "COC Haaglanden"
-    },
-    {
-      "id": "utrecht-2026-12-09-stomp-kabul-a-gogo",
-      "city": "Utrecht",
-      "date": "2026-12-09",
-      "start": "19:00",
-      "end": "22:00",
-      "title": "STOMP @ KABUL à GoGo",
-      "venue": "Kabul à GoGo",
-      "address": "Gietijzerstraat 3",
-      "price": null,
-      "tags": [
-        "Dans"
-      ],
-      "description": "Inclusieve linedance-avond van het queer collectief STOMP.",
-      "descriptionEn": "Inclusive line dancing night by queer collective STOMP.",
-      "url": "https://www.qmeet.nl/in/utrecht/2124/stomp-kabul-gogo",
-      "recurring": false,
-      "confidence": "high",
-      "community": false,
-      "organizer": "STOMP"
-    },
-    {
-      "id": "utrecht-2026-12-09-wednesday-s-sit-chat",
-      "city": "Utrecht",
-      "date": "2026-12-09",
-      "start": "21:00",
-      "end": "23:00",
-      "title": "Wednesday's Sit & Chat",
-      "venue": "The 5th",
-      "address": "Neude 4",
-      "price": null,
-      "tags": [
-        "Borrel"
-      ],
-      "description": "Ontspannen doordeweekse borrel van Utrecht LGBT+.",
-      "descriptionEn": "Relaxed midweek social evening by Utrecht LGBT+.",
-      "url": "https://www.qmeet.nl/in/utrecht/2711/wednesday-s-sit-chat",
-      "recurring": false,
-      "confidence": "high",
-      "community": true,
-      "organizer": "Utrecht LGBT+"
-    },
-    {
-      "id": "utrecht-2026-12-10-trans-queer-utrecht-hangout",
-      "city": "Utrecht",
-      "date": "2026-12-10",
-      "start": "14:00",
-      "end": "18:00",
-      "title": "Trans & Queer Utrecht Hangout",
-      "venue": "Moira",
-      "address": "Wolvenstraat 10",
-      "price": null,
-      "tags": [
-        "Trans & nb",
-        "Chill"
-      ],
-      "description": "Informele ontmoeting voor trans en queer mensen bij Moira.",
-      "descriptionEn": "Informal hangout for trans and queer people at Moira.",
-      "url": "https://www.qmeet.nl/in/utrecht/2701/trans-queer-utrecht-hangout",
-      "recurring": false,
-      "confidence": "high",
-      "community": true
-    },
-    {
-      "id": "rotterdam-2026-12-10-art-with-taz-lino-print-workshop",
-      "city": "Rotterdam",
-      "date": "2026-12-10",
-      "start": "18:00",
-      "end": "21:00",
-      "title": "Art with Taz – Lino Print Workshop",
-      "venue": "Time Window",
-      "address": "Teilingerstraat 120",
-      "price": null,
-      "tags": [
-        "Creatief"
-      ],
-      "description": "Linodrukworkshop voor beginners in een queer ruimte.",
-      "descriptionEn": "Beginner-friendly lino printing workshop in a queer space.",
-      "url": "https://www.qmeet.nl/in/rotterdam/2594/art-with-taz-lino-print-workshop",
-      "recurring": false,
-      "confidence": "high",
-      "community": true
-    },
-    {
-      "id": "utrecht-2026-12-10-queer-book-club-nightwood",
-      "city": "Utrecht",
-      "date": "2026-12-10",
-      "start": "19:00",
-      "end": "21:00",
-      "title": "Queer Book Club: Nightwood",
-      "venue": "De Uithoek handarbeidlokaal",
-      "address": "2e Daalsedijk 2b",
-      "price": null,
-      "tags": [
-        "Boeken",
-        "EN"
-      ],
-      "description": "Engelstalige boekenclub bespreekt de queer klassieker Nightwood.",
-      "descriptionEn": "English-language book club discussing the queer classic Nightwood.",
-      "url": "https://www.qmeet.nl/in/utrecht/1923/queer-book-club-nightwood",
-      "recurring": false,
-      "confidence": "high",
-      "community": true,
-      "organizer": "Utrecht LGBT+"
-    },
-    {
-      "id": "amsterdam-2026-12-10-bi-cafe-amsterdam",
-      "city": "Amsterdam",
-      "date": "2026-12-10",
-      "start": "19:30",
-      "end": "22:00",
-      "title": "Bi+café Amsterdam",
-      "venue": "Bar Buka",
-      "address": "Albert Cuypstraat 124",
-      "price": null,
-      "tags": [
-        "Borrel"
-      ],
-      "description": "Gezellige borrelavond voor bi+ mensen om elkaar te ontmoeten.",
-      "descriptionEn": "A cosy evening for bi+ people to have a drink and meet each other.",
-      "url": "https://www.qmeet.nl/in/amsterdam/1511/bi-caf-amsterdam",
-      "recurring": false,
-      "confidence": "high",
-      "community": true
-    },
-    {
-      "id": "amsterdam-2026-12-10-queer-comedy-open-mic",
-      "city": "Amsterdam",
-      "date": "2026-12-10",
-      "start": "19:30",
-      "end": null,
-      "title": "Queer Comedy Open Mic",
-      "venue": "Dopamine Comedy Club (Cafe de Plakhoek)",
-      "address": "Cornelis Trooststraat 68",
-      "price": null,
-      "tags": [
-        "Comedy",
-        "Open mic"
-      ],
-      "description": "Open mic stand-upavond met LHBTQ+ comedians uit Amsterdam en verder.",
-      "descriptionEn": "Open mic stand-up night featuring LGBTQ+ comedians from Amsterdam and beyond.",
-      "url": "https://www.qmeet.nl/in/amsterdam/2629/queer-comedy-open-mic",
-      "recurring": true,
-      "confidence": "medium",
-      "community": false
-    },
-    {
-      "id": "amsterdam-2026-12-10-queer-stories",
-      "city": "Amsterdam",
-      "date": "2026-12-10",
-      "start": "20:00",
-      "end": "23:00",
-      "title": "Queer Stories",
-      "venue": "Mezrab",
-      "address": "Veemkade 576",
-      "price": null,
-      "tags": [
-        "Talk",
-        "Cultuur"
-      ],
-      "description": "Avond vol verhalen en muziek over LHBTQI+ thema’s.",
-      "descriptionEn": "An evening of stories and music on LGBTQI+ themes.",
-      "url": "https://www.qmeet.nl/in/amsterdam/18/queer-stories",
-      "recurring": false,
-      "confidence": "high",
-      "community": false,
-      "organizer": "Mezrab"
-    },
-    {
-      "id": "den-haag-2026-12-10-drag-me-to-roxy",
-      "city": "Den Haag",
-      "date": "2026-12-10",
-      "start": "20:30",
-      "end": "21:30",
-      "title": "Drag Me to RoXY",
-      "venue": "Zaal 3",
-      "address": "De Constant Rebecqueplein 20-A",
-      "price": "€16,50",
-      "tags": [
-        "Drag",
-        "Theater"
-      ],
-      "description": "Solo-dragvoorstelling over de legendarische Amsterdamse club RoXY.",
-      "descriptionEn": "Solo drag show reviving Amsterdam’s legendary 90s nightclub RoXY.",
-      "url": "https://www.qmeet.nl/in/the-hague/2112/drag-me-to-roxy",
-      "recurring": false,
-      "confidence": "high",
-      "community": false
-    },
-    {
-      "id": "amsterdam-2026-12-11-sillage-party-by-the-queer-agenda-x-the-opel-shop",
-      "city": "Amsterdam",
-      "date": "2026-12-11",
-      "start": "20:00",
-      "end": "03:00",
-      "title": "Sillage Party by The Queer Agenda x The Opel Shop",
-      "venue": "Opel Shop",
-      "address": "Aambeeldstraat 9",
-      "price": null,
-      "tags": [
-        "Party",
-        "Trans & nb"
-      ],
-      "description": "Benefietfeest van The Queer Agenda voor de genderbevestigende operatie van kunstenaar Yazz.",
-      "descriptionEn": "Fundraiser party by The Queer Agenda for artist Yazz’s gender-affirming surgery.",
-      "url": "https://www.qmeet.nl/in/amsterdam/2699/sillage-party-by-the-queer-agenda-x-the-opel-shop",
-      "recurring": false,
-      "confidence": "high",
-      "community": false,
-      "organizer": "The Queer Agenda"
-    },
-    {
-      "id": "utrecht-2026-12-11-becoming-trans-masc",
-      "city": "Utrecht",
-      "date": "2026-12-11",
-      "start": "20:00",
-      "end": null,
-      "title": "BECOMING Trans Masc",
-      "venue": "Theater Kikker",
-      "address": "Ganzenmarkt 14",
-      "price": "€18",
-      "tags": [
-        "Theater",
-        "Trans & nb"
-      ],
-      "description": "Avond met theater, dialoog en muziek rond transmasculiene identiteit.",
-      "descriptionEn": "An evening of performance, dialogue and music celebrating trans-masculine identity.",
-      "url": "https://www.qmeet.nl/in/the-hague/2667/becoming-trans-masc",
-      "recurring": false,
-      "confidence": "high",
-      "community": false,
-      "organizer": "Black Silk"
-    },
-    {
-      "id": "den-haag-2026-12-11-queer-vrijdag",
-      "city": "Den Haag",
-      "date": "2026-12-11",
-      "start": "20:00",
-      "end": "23:00",
-      "title": "Queer Vrijdag",
-      "venue": "COC Haaglanden",
-      "address": "Scheveningseveer 7",
-      "price": null,
-      "tags": [
-        "Borrel"
-      ],
-      "description": "Begin je weekend in het COC Café met nieuwe mensen ontmoeten.",
-      "descriptionEn": "Start your weekend at the COC Café and meet new people.",
-      "url": "https://www.cochaaglanden.nl/event/queer-vrijdag/2026-12-11/",
-      "recurring": true,
-      "confidence": "medium",
-      "community": true,
-      "organizer": "COC Haaglanden"
-    },
-    {
-      "id": "groningen-2026-12-11-dorothys-christmas-prized-bingo",
-      "city": "Groningen",
-      "date": "2026-12-11",
-      "start": "20:30",
-      "end": "23:30",
-      "title": "Dorothys Christmas Prized Bingo!",
-      "venue": "Dorothy's Bar",
-      "address": "Pottebakkersrijge 2",
-      "price": null,
-      "tags": [
-        "Spelletjes"
-      ],
-      "description": "Kerstbingo met prijzen en bitterballen in Dorothy’s Bar.",
-      "descriptionEn": "Christmas bingo with prizes and bitterballen at Dorothy’s Bar.",
-      "url": "https://www.qmeet.nl/in/groningen/2742/dorothys-christmas-prized-bingo",
-      "recurring": false,
-      "confidence": "high",
-      "community": false,
-      "organizer": "Dorothy's Bar"
-    },
-    {
-      "id": "eindhoven-2026-12-12-coffee-at-lucifer",
-      "city": "Eindhoven",
-      "date": "2026-12-12",
-      "start": "10:00",
-      "end": "11:30",
-      "title": "Coffee at Lucifer",
-      "venue": "Lucifer Coffee",
-      "address": "Kleine Berg 47",
-      "price": null,
-      "tags": [
-        "Chill"
-      ],
-      "description": "Ontspannen ochtendmeetup met koffie voor de queer community.",
-      "descriptionEn": "Relaxed morning coffee meetup for the queer community.",
-      "url": "https://www.qmeet.nl/in/eindhoven/1111/coffee-at-lucifer",
-      "recurring": false,
-      "confidence": "high",
-      "community": true
-    },
-    {
-      "id": "amsterdam-2026-12-12-lgbt-history-tour-amsterdam",
-      "city": "Amsterdam",
-      "date": "2026-12-12",
-      "start": "11:00",
-      "end": "13:00",
-      "title": "LGBT History Tour Amsterdam",
-      "venue": "Homomonument",
-      "address": "Westermarkt 1",
-      "price": "€35",
-      "tags": [
-        "Wandeling",
-        "Cultuur",
-        "EN"
-      ],
-      "description": "Engelstalige wandeltour langs de queer geschiedenis van Amsterdam.",
-      "descriptionEn": "English-language walking tour through Amsterdam’s queer history.",
-      "url": "https://www.qmeet.nl/in/amsterdam/610/lgbt-history-tour-amsterdam",
-      "recurring": true,
-      "confidence": "medium",
-      "community": false
-    },
-    {
-      "id": "haarlem-2026-12-12-pickleball-play-and-lunch",
-      "city": "Haarlem",
-      "date": "2026-12-12",
-      "start": "11:00",
-      "end": "14:00",
-      "title": "Pickleball Play and Lunch",
-      "venue": "Sportpark Ruud v.d. Geest",
-      "address": "Piet Voskuilenstraat 1",
-      "price": "€20",
-      "tags": [
-        "Sport",
-        "Eten"
-      ],
-      "description": "Pickleballtoernooi met lunch voor de LHBTI+ community.",
-      "descriptionEn": "Pickleball tournament and lunch for the LGBTI+ community.",
-      "url": "https://www.qmeet.nl/in/haarlem/2650/pickleball-play-and-lunch",
-      "recurring": false,
-      "confidence": "high",
-      "community": true
-    },
-    {
-      "id": "utrecht-2026-12-12-lesbi-lunch",
-      "city": "Utrecht",
-      "date": "2026-12-12",
-      "start": "11:30",
-      "end": "17:30",
-      "title": "LesBi+ Lunch",
-      "venue": "LE:EN",
-      "address": "Heuveloord 140",
-      "price": null,
-      "tags": [
-        "Brunch",
-        "Sapphic"
-      ],
-      "description": "Lunch met activiteiten voor lesbische en bi+ vrouwen van COC Nederland.",
-      "descriptionEn": "A LesBi+ lunch with activities hosted by COC Nederland.",
-      "url": "https://www.qmeet.nl/in/utrecht/2577/lesbi-lunch",
-      "recurring": false,
-      "confidence": "high",
-      "community": true,
-      "organizer": "COC Nederland"
-    },
-    {
-      "id": "utrecht-2026-12-12-prettig-anders-regenboogcafe",
-      "city": "Utrecht",
-      "date": "2026-12-12",
-      "start": "14:00",
-      "end": "17:00",
-      "title": "Prettig Anders Regenboogcafé",
-      "venue": "in de 3 Krone",
-      "address": "Oudegracht 227",
-      "price": null,
-      "tags": [
-        "Borrel"
-      ],
-      "description": "Regenboogcafé van Prettig Anders met het thema licht.",
-      "descriptionEn": "Prettig Anders rainbow café with the theme of light.",
-      "url": "https://www.cocmiddennederland.nl/events/prettig-anders-regenboogcafe-3",
-      "recurring": false,
-      "confidence": "high",
-      "community": true,
-      "organizer": "Prettig Anders"
-    },
-    {
-      "id": "den-haag-2026-12-12-queer-aan-zee-meetup",
-      "city": "Den Haag",
-      "date": "2026-12-12",
-      "start": "16:00",
-      "end": "20:00",
-      "title": "Queer aan Zee Meetup",
-      "venue": "Café De Prael",
-      "address": "Esperantoplein 20",
-      "price": null,
-      "tags": [
-        "Borrel"
-      ],
-      "description": "Gezellige meetup om nieuwe queer mensen te ontmoeten.",
-      "descriptionEn": "A cosy meetup to meet new queer people.",
-      "url": "https://www.qmeet.nl/in/the-hague/492/queer-aan-zee-meetup",
-      "recurring": false,
-      "confidence": "high",
-      "community": true,
-      "organizer": "Queer aan Zee"
-    },
-    {
-      "id": "groningen-2026-12-12-dorothys-bar-christmas-karaoke",
-      "city": "Groningen",
-      "date": "2026-12-12",
-      "start": "18:00",
-      "end": "01:00",
-      "title": "Dorothys Bar Christmas Karaoke",
-      "venue": "Dorothy's Bar",
-      "address": "Pottebakkersrijge 2",
-      "price": "gratis",
-      "tags": [
-        "Muziek",
-        "Drag"
-      ],
-      "description": "Kerstkaraoke met dj en dragoptreden in Dorothy’s Bar.",
-      "descriptionEn": "Christmas karaoke with a DJ and a drag appearance at Dorothy’s Bar.",
-      "url": "https://www.qmeet.nl/in/groningen/2743/dorothys-bar-christmas-karaoke-sat-12th-dec-with-live-dj",
-      "recurring": false,
-      "confidence": "high",
-      "community": false,
-      "organizer": "Dorothy's Bar"
-    },
-    {
-      "id": "den-haag-2026-12-12-midwinterdiner-door-blahaj-blast",
-      "city": "Den Haag",
-      "date": "2026-12-12",
-      "start": "19:00",
-      "end": "23:00",
-      "title": "Midwinterdiner door Blahaj Blast",
-      "venue": "COC Haaglanden",
-      "address": "Scheveningseveer 7",
-      "price": "gratis",
-      "tags": [
-        "Trans & nb",
-        "Eten"
-      ],
-      "description": "Gratis midwinterdiner voor trans, non-binaire en genderdiverse personen.",
-      "descriptionEn": "Free midwinter dinner for trans, non-binary and gender-diverse people.",
-      "url": "https://www.cochaaglanden.nl/event/midwinterdiner-door-blahaj-blast/",
-      "recurring": false,
-      "confidence": "high",
-      "community": true,
-      "organizer": "COC Haaglanden"
-    },
-    {
-      "id": "rotterdam-2026-12-13-queer-sunday-cafe-vintage-market",
-      "city": "Rotterdam",
-      "date": "2026-12-13",
-      "start": "13:00",
-      "end": "16:00",
-      "title": "Queer Sunday Café + Vintage Market",
-      "venue": "OASE Rotterdam",
-      "address": "Schiehaven 15-A",
-      "price": null,
-      "tags": [
-        "Sapphic",
-        "Markt"
-      ],
-      "description": "Koffie en kennismakingsspelletjes voor lesbische en queer vrouwen, met vintagemarkt.",
-      "descriptionEn": "Coffee and ice-breaker games for local lesbians, plus a vintage market.",
-      "url": "https://www.qmeet.nl/in/rotterdam/1202/queer-sunday-caf-vintage-market",
-      "recurring": false,
-      "confidence": "high",
-      "community": true
-    },
-    {
-      "id": "utrecht-2026-12-13-lesbian-book-club",
-      "city": "Utrecht",
-      "date": "2026-12-13",
-      "start": "14:00",
-      "end": "16:00",
-      "title": "Lesbian Book Club",
-      "venue": "bibliotheek Neude",
-      "address": null,
-      "price": null,
-      "tags": [
-        "Boeken",
-        "Sapphic"
-      ],
-      "description": "Eindejaarsbijeenkomst van de Lesbian Book Club met boekenruil.",
-      "descriptionEn": "Year-end gathering of the Lesbian Book Club with a queer book swap.",
-      "url": "https://www.qmeet.nl/in/utrecht/2137/lesbian-book-club",
-      "recurring": false,
-      "confidence": "high",
-      "community": true
-    },
-    {
-      "id": "haarlem-2026-12-13-boardgame-group",
-      "city": "Haarlem",
-      "date": "2026-12-13",
-      "start": "14:00",
-      "end": null,
-      "title": "Boardgame Group",
-      "venue": "Boardroom Café",
-      "address": "Kruisweg 60",
-      "price": null,
-      "tags": [
-        "Spelletjes"
-      ],
-      "description": "Maandelijkse queer spelletjesmiddag op de tweede zondag.",
-      "descriptionEn": "Monthly queer board game afternoon on the second Sunday.",
-      "url": "https://www.qmeet.nl/in/haarlem/1049/boardgame-group",
-      "recurring": true,
-      "confidence": "medium",
-      "community": true
-    },
-    {
-      "id": "utrecht-2026-12-13-zondagmiddag-borrel-50plus-coc-mnl",
-      "city": "Utrecht",
-      "date": "2026-12-13",
-      "start": "15:00",
-      "end": null,
-      "title": "Zondagmiddag borrel | 50Plus COC MNL",
-      "venue": "Doopsgezinde kerk",
-      "address": "Oudegracht 270",
-      "price": null,
-      "tags": [
-        "Borrel",
-        "50+"
-      ],
-      "description": "Maandelijkse zondagmiddagborrel voor LHBTIQ+’ers van 50 jaar en ouder.",
-      "descriptionEn": "Monthly Sunday afternoon drinks for LGBTIQ+ people aged 50 and over.",
-      "url": "https://www.cocmiddennederland.nl/events/zondagmiddag-borrel-50plus-coc-mnl-2",
-      "recurring": true,
-      "confidence": "medium",
-      "community": true,
-      "organizer": "COC Midden-Nederland"
-    },
-    {
-      "id": "amsterdam-2026-12-13-queer-crafting-at-bar-buka",
-      "city": "Amsterdam",
-      "date": "2026-12-13",
-      "start": "16:00",
-      "end": "19:00",
-      "title": "Queer Crafting at Bar Buka",
-      "venue": "Bar Buka",
-      "address": "Albert Cuypstraat 124",
-      "price": null,
-      "tags": [
-        "Creatief",
-        "Chill"
-      ],
-      "description": "Creatieve middag met breien, knutselen of tekenen voor queers.",
-      "descriptionEn": "A cosy creative afternoon of knitting, crafting or drawing for queer people.",
-      "url": "https://www.qmeet.nl/in/amsterdam/68/queer-crafting-at-bar-buka",
-      "recurring": false,
-      "confidence": "high",
-      "community": true
-    },
-    {
-      "id": "rotterdam-2026-12-13-movie-afternoon-aspec-short-movies",
-      "city": "Rotterdam",
-      "date": "2026-12-13",
-      "start": "16:00",
-      "end": "18:00",
-      "title": "Movie afternoon - Aspec short movies",
-      "venue": "Time Window",
-      "address": "Teilingerstraat 120",
-      "price": null,
-      "tags": [
-        "Film"
-      ],
-      "description": "Korte films over aro- en aseksualiteit met nagesprek.",
-      "descriptionEn": "Short films on aromantic and asexual experiences with discussion.",
-      "url": "https://www.qmeet.nl/in/rotterdam/2595/movie-afternoon-aspec-short-movies",
-      "recurring": false,
-      "confidence": "high",
-      "community": true,
-      "organizer": "Greens and Purples"
-    },
-    {
-      "id": "online-2026-12-13-vallende-sterren-de-podcast-nieuwe-aflevering",
-      "city": "Online",
-      "date": "2026-12-13",
-      "start": null,
-      "end": null,
-      "title": "Vallende Sterren de Podcast: nieuwe aflevering",
-      "venue": "Online",
-      "address": null,
-      "price": null,
-      "tags": [
-        "Podcast",
-        "Online",
-        "Drag"
-      ],
-      "description": "Elke zondag een nieuwe aflevering van de queer podcast van dragqueens Nicky Jakk en Glam from the Dam.",
-      "descriptionEn": "A new episode every Sunday of the queer podcast by drag queens Nicky Jakk and Glam from the Dam.",
-      "url": "https://www.instagram.com/vallendesterrendepodcast/",
-      "recurring": true,
-      "confidence": "medium",
-      "community": false,
-      "organizer": "Vallende Sterren"
-    },
     {
       "id": "amsterdam-2026-12-14-an-evening-with-april",
       "city": "Amsterdam",
@@ -853,6 +237,27 @@
       "organizer": "KLUP KWEER"
     },
     {
+      "id": "den-haag-2026-12-17-lezing-a-queer-community-in-books-met-blind-book-date",
+      "city": "Den Haag",
+      "date": "2026-12-17",
+      "start": "18:00",
+      "end": null,
+      "title": "Lezing 'A Queer Community in Books' met Blind Book Date",
+      "venue": "Bibliotheek Mariahoeve",
+      "address": null,
+      "price": null,
+      "tags": [
+        "Boeken",
+        "Talk"
+      ],
+      "description": "Lezing over queer gemeenschap in boeken met een blind book date.",
+      "descriptionEn": "Lecture on queer community in books with a blind book date.",
+      "url": "https://www.qmeet.nl/in/the-hague/2628/lecture-a-queer-community-in-books-with-blind-book-date",
+      "recurring": false,
+      "confidence": "high",
+      "community": true
+    },
+    {
       "id": "eindhoven-2026-12-17-thursday-drinks-at-cocktailbar-mundial",
       "city": "Eindhoven",
       "date": "2026-12-17",
@@ -982,6 +387,48 @@
       "organizer": "Black Silk"
     },
     {
+      "id": "den-haag-2026-12-18-queer-women-speed-dating-25-40-jaar",
+      "city": "Den Haag",
+      "date": "2026-12-18",
+      "start": "20:00",
+      "end": null,
+      "title": "Queer Women Speed Dating (25-40 jaar)",
+      "venue": "Bisou Social Club",
+      "address": null,
+      "price": null,
+      "tags": [
+        "Dating",
+        "Sapphic"
+      ],
+      "description": "Speeddaten voor queer vrouwen van 25 tot 40 jaar.",
+      "descriptionEn": "Speed dating for queer women aged 25 to 40.",
+      "url": "https://www.qmeet.nl/in/the-hague/2751/queer-women-speed-dating-25-40-yrs",
+      "recurring": false,
+      "confidence": "high",
+      "community": false
+    },
+    {
+      "id": "amsterdam-2026-12-18-bring-drag-back-to-the-theatre-5-dirty-disco-bingo",
+      "city": "Amsterdam",
+      "date": "2026-12-18",
+      "start": "20:30",
+      "end": null,
+      "title": "Bring Drag Back to the Theatre #5: Dirty Disco Bingo",
+      "venue": "Plein Theater",
+      "address": null,
+      "price": null,
+      "tags": [
+        "Drag",
+        "Spelletjes"
+      ],
+      "description": "Dragbingo met discothema in Plein Theater.",
+      "descriptionEn": "Disco-themed drag bingo at Plein Theater.",
+      "url": "https://www.qmeet.nl/in/amsterdam/2078/bring-drag-back-to-the-theatre-5-dirty-disco-bingo",
+      "recurring": false,
+      "confidence": "high",
+      "community": false
+    },
+    {
       "id": "amsterdam-2026-12-19-lgbt-history-tour-amsterdam",
       "city": "Amsterdam",
       "date": "2026-12-19",
@@ -1024,6 +471,27 @@
       "confidence": "medium",
       "community": true,
       "organizer": "Litterbox"
+    },
+    {
+      "id": "eindhoven-2026-12-19-fem-vibes",
+      "city": "Eindhoven",
+      "date": "2026-12-19",
+      "start": "14:00",
+      "end": null,
+      "title": "Fem Vibes",
+      "venue": "Pand 54",
+      "address": null,
+      "price": null,
+      "tags": [
+        "Sapphic",
+        "Chill"
+      ],
+      "description": "Femme-gerichte queer middag in Pand 54.",
+      "descriptionEn": "Femme-focused queer afternoon at Pand 54.",
+      "url": "https://www.qmeet.nl/in/eindhoven/2773/fem-vibes",
+      "recurring": false,
+      "confidence": "high",
+      "community": true
     },
     {
       "id": "amsterdam-2026-12-19-be-pride-winter-fest-trek-je-foutste-trui-aan",
@@ -1302,6 +770,27 @@
       "organizer": "Vallende Sterren"
     },
     {
+      "id": "utrecht-2026-12-21-lady-marmalade-friends-three-wishes-night",
+      "city": "Utrecht",
+      "date": "2026-12-21",
+      "start": "20:30",
+      "end": null,
+      "title": "Lady Marmalade & Friends: Three Wishes Night",
+      "venue": "Stadsschouwburg Utrecht",
+      "address": null,
+      "price": null,
+      "tags": [
+        "Drag",
+        "Theater"
+      ],
+      "description": "Dragshow met Lady Marmalade en vrienden in de Stadsschouwburg.",
+      "descriptionEn": "Drag show with Lady Marmalade and friends at the Stadsschouwburg.",
+      "url": "https://www.qmeet.nl/in/utrecht/2755/lady-marmalade-friends-three-wishes-night",
+      "recurring": false,
+      "confidence": "high",
+      "community": false
+    },
+    {
       "id": "amsterdam-2026-12-22-queer-poetry-night",
       "city": "Amsterdam",
       "date": "2026-12-22",
@@ -1429,6 +918,27 @@
       "organizer": "COC Midden-Nederland"
     },
     {
+      "id": "den-haag-2026-12-25-queer-planet-s-community-holiday-dinner",
+      "city": "Den Haag",
+      "date": "2026-12-25",
+      "start": "19:00",
+      "end": null,
+      "title": "Queer Planet's Community Holiday Dinner",
+      "venue": "Voedsellokaal De Gymzaal",
+      "address": null,
+      "price": null,
+      "tags": [
+        "Eten"
+      ],
+      "description": "Gezamenlijk queer kerstdiner voor de community.",
+      "descriptionEn": "Community holiday dinner for queer people.",
+      "url": "https://www.qmeet.nl/in/the-hague/2776/queer-planet-s-community-holiday-dinner",
+      "recurring": false,
+      "confidence": "high",
+      "community": true,
+      "organizer": "Queer Planet"
+    },
+    {
       "id": "amsterdam-2026-12-25-trans-and-friends-cafe-inclusion-open-mic",
       "city": "Amsterdam",
       "date": "2026-12-25",
@@ -1490,6 +1000,27 @@
       "confidence": "medium",
       "community": true,
       "organizer": "Transfem Haarlem"
+    },
+    {
+      "id": "amsterdam-2026-12-26-holiday-potluck-2026",
+      "city": "Amsterdam",
+      "date": "2026-12-26",
+      "start": "18:00",
+      "end": null,
+      "title": "Holiday Potluck 2026",
+      "venue": "We Are Queer",
+      "address": null,
+      "price": null,
+      "tags": [
+        "Eten",
+        "Netwerk"
+      ],
+      "description": "Queer potluck-diner in de kerstperiode.",
+      "descriptionEn": "Queer holiday potluck dinner.",
+      "url": "https://www.qmeet.nl/in/amsterdam/2760/holiday-potluck-2026",
+      "recurring": false,
+      "confidence": "high",
+      "community": true
     },
     {
       "id": "nijmegen-2026-12-26-in-extase-gay-dance-party-for-men-30",
@@ -1577,6 +1108,28 @@
       "confidence": "high",
       "community": true,
       "organizer": "COC Rotterdam"
+    },
+    {
+      "id": "utrecht-2026-12-27-space-queer-christmas-dinner",
+      "city": "Utrecht",
+      "date": "2026-12-27",
+      "start": "16:00",
+      "end": "19:30",
+      "title": "spACE Queer Christmas Dinner",
+      "venue": "In de 3 Krone",
+      "address": "Oudegracht 227",
+      "price": null,
+      "tags": [
+        "Eten",
+        "Netwerk"
+      ],
+      "description": "Queer kerstdiner van spACE in Utrecht.",
+      "descriptionEn": "Queer Christmas dinner by spACE in Utrecht.",
+      "url": "https://www.instagram.com/space_utrecht/",
+      "recurring": false,
+      "confidence": "high",
+      "community": true,
+      "organizer": "spACE Utrecht"
     },
     {
       "id": "utrecht-2026-12-27-lazy-queer-sunday-christmas-special",
@@ -1959,6 +1512,27 @@
       "organizer": "KLUP KWEER"
     },
     {
+      "id": "amsterdam-2027-01-08-walk-along-with-coc-amsterdam-light-festival",
+      "city": "Amsterdam",
+      "date": "2027-01-08",
+      "start": "19:00",
+      "end": null,
+      "title": "Walk Along with COC: Amsterdam Light Festival",
+      "venue": "Centraal Station",
+      "address": null,
+      "price": null,
+      "tags": [
+        "Wandeling"
+      ],
+      "description": "Gezamenlijke wandeling met COC langs het Amsterdam Light Festival.",
+      "descriptionEn": "Group walk with COC along the Amsterdam Light Festival.",
+      "url": "https://www.qmeet.nl/in/amsterdam/2757/walk-along-with-coc-amsterdam-light-festival",
+      "recurring": false,
+      "confidence": "high",
+      "community": true,
+      "organizer": "COC Amsterdam"
+    },
+    {
       "id": "den-haag-2027-01-08-queer-vrijdag",
       "city": "Den Haag",
       "date": "2027-01-08",
@@ -2062,6 +1636,28 @@
       "confidence": "medium",
       "community": true,
       "organizer": "COC Haaglanden"
+    },
+    {
+      "id": "utrecht-2027-01-10-zondagmiddag-borrel-50plus-coc-mnl",
+      "city": "Utrecht",
+      "date": "2027-01-10",
+      "start": "15:00",
+      "end": null,
+      "title": "Zondagmiddag borrel | 50Plus COC MNL",
+      "venue": "Doopsgezinde kerk",
+      "address": "Oudegracht 270",
+      "price": null,
+      "tags": [
+        "Borrel",
+        "50+"
+      ],
+      "description": "Zondagmiddagborrel voor 50-plussers van COC Midden-Nederland.",
+      "descriptionEn": "Sunday afternoon drinks for over-50s by COC Midden-Nederland.",
+      "url": "https://www.cocmiddennederland.nl/events/zondagmiddag-borrel-50plus-coc-mnl-2",
+      "recurring": false,
+      "confidence": "high",
+      "community": true,
+      "organizer": "COC Midden-Nederland"
     },
     {
       "id": "online-2027-01-10-vallende-sterren-de-podcast-nieuwe-aflevering",
