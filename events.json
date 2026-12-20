@@ -1,604 +1,6 @@
 {
-  "checkedAt": "2026-12-14",
+  "checkedAt": "2026-12-20",
   "events": [
-    {
-      "id": "amsterdam-2026-12-14-an-evening-with-april",
-      "city": "Amsterdam",
-      "date": "2026-12-14",
-      "start": "20:30",
-      "end": "23:00",
-      "title": "An evening with April",
-      "venue": "Café DeLaMar",
-      "address": "Marnixstraat 402",
-      "price": null,
-      "tags": [
-        "Drag",
-        "Spelletjes"
-      ],
-      "description": "Dragqueen Miss April Summer presenteert haar spelshow met meezingers en prijzen.",
-      "descriptionEn": "Drag queen Miss April Summer hosts her game show with sing-alongs and prizes.",
-      "url": "https://www.qmeet.nl/in/amsterdam/1603/an-evening-with-april",
-      "recurring": false,
-      "confidence": "high",
-      "community": false
-    },
-    {
-      "id": "amsterdam-2026-12-15-roze-stadsdorp-christmas-drinks-at-de-kroon",
-      "city": "Amsterdam",
-      "date": "2026-12-15",
-      "start": "17:00",
-      "end": null,
-      "title": "Roze Stadsdorp Christmas Drinks at De Kroon",
-      "venue": "De Kroon (Regina)",
-      "address": "Rembrandtplein 17",
-      "price": null,
-      "tags": [
-        "Borrel",
-        "50+"
-      ],
-      "description": "Jaarlijkse kerstborrel van Roze Stadsdorp Amsterdam.",
-      "descriptionEn": "Annual Christmas drinks of Roze Stadsdorp Amsterdam.",
-      "url": "https://www.qmeet.nl/in/amsterdam/2706/roze-stadsdorp-christmas-drinks-at-de-kroon",
-      "recurring": false,
-      "confidence": "high",
-      "community": true,
-      "organizer": "Roze Stadsdorp Amsterdam"
-    },
-    {
-      "id": "amsterdam-2026-12-15-new-shit",
-      "city": "Amsterdam",
-      "date": "2026-12-15",
-      "start": "19:30",
-      "end": "22:00",
-      "title": "NEW SHIT",
-      "venue": "KLUP",
-      "address": "Tweede Schinkelstraat 26h",
-      "price": null,
-      "tags": [
-        "Open mic",
-        "Boeken",
-        "Trans & nb"
-      ],
-      "description": "Maandelijkse open mic voor queer en trans schrijvers met nieuw werk.",
-      "descriptionEn": "Monthly open mic for queer and trans writers sharing new work.",
-      "url": "https://www.qmeet.nl/in/amsterdam/1803/new-shit",
-      "recurring": true,
-      "confidence": "medium",
-      "community": true
-    },
-    {
-      "id": "den-haag-2026-12-16-eetcafe-elke-woensdag-bij-coc-haaglanden",
-      "city": "Den Haag",
-      "date": "2026-12-16",
-      "start": "16:00",
-      "end": "21:00",
-      "title": "Eetcafé – elke woensdag bij COC Haaglanden",
-      "venue": "COC Haaglanden",
-      "address": "Scheveningseveer 7",
-      "price": "€7,50",
-      "tags": [
-        "Eten"
-      ],
-      "description": "Wekelijkse vegetarische community-maaltijd bij COC Haaglanden.",
-      "descriptionEn": "Weekly vegetarian community dinner at COC Haaglanden.",
-      "url": "https://www.cochaaglanden.nl/event/eetcafe-elke-woensdag-bij-coc-haaglanden-7-4/2026-12-16/",
-      "recurring": true,
-      "confidence": "medium",
-      "community": true,
-      "organizer": "COC Haaglanden"
-    },
-    {
-      "id": "amsterdam-2026-12-16-stomp-queer-line-dance",
-      "city": "Amsterdam",
-      "date": "2026-12-16",
-      "start": "18:45",
-      "end": null,
-      "title": "STOMP Queer Line Dance",
-      "venue": "Melkweg",
-      "address": "Lijnbaansgracht 234A",
-      "price": null,
-      "tags": [
-        "Dans",
-        "Party"
-      ],
-      "description": "Feestelijke queer linedance-avond met beginnerslessen en popmuziek.",
-      "descriptionEn": "Festive queer line dancing night with beginner lessons and pop anthems.",
-      "url": "https://www.qmeet.nl/in/amsterdam/2642/stomp-queer-line-dance",
-      "recurring": false,
-      "confidence": "high",
-      "community": false,
-      "organizer": "STOMP"
-    },
-    {
-      "id": "haarlem-2026-12-16-autiroze",
-      "city": "Haarlem",
-      "date": "2026-12-16",
-      "start": "19:00",
-      "end": "22:00",
-      "title": "AutiRoze",
-      "venue": "Het Badhuis",
-      "address": "Leidseplein 49",
-      "price": null,
-      "tags": [
-        "Borrel"
-      ],
-      "description": "Rustige ontmoeting voor LHBTQ+ volwassenen met autisme of ADHD.",
-      "descriptionEn": "Quiet meetup for LGBTQ+ adults with autism, ADHD or other neurodiversity.",
-      "url": "https://www.qmeet.nl/in/haarlem/743/autiroze",
-      "recurring": false,
-      "confidence": "high",
-      "community": true,
-      "organizer": "AutiRoze"
-    },
-    {
-      "id": "amsterdam-2026-12-16-the-gift-of-christmas-the-queer-keys-christmas-show",
-      "city": "Amsterdam",
-      "date": "2026-12-16",
-      "start": "20:00",
-      "end": "21:30",
-      "title": "The Gift of Christmas: The Queer Keys Christmas Show",
-      "venue": "RITA Community Center",
-      "address": "Reguliersdwarsstraat 54",
-      "price": "gratis",
-      "tags": [
-        "Muziek"
-      ],
-      "description": "Kerstconcert van het LHBTQIA+ vocaal ensemble The Queer Keys.",
-      "descriptionEn": "Christmas concert by LGBTQIA+ vocal ensemble The Queer Keys.",
-      "url": "https://www.qmeet.nl/in/amsterdam/2696/the-gift-of-christmas-the-queer-keys-christmas-show",
-      "recurring": false,
-      "confidence": "high",
-      "community": false,
-      "organizer": "The Queer Keys"
-    },
-    {
-      "id": "den-haag-2026-12-16-orpheus",
-      "city": "Den Haag",
-      "date": "2026-12-16",
-      "start": "20:00",
-      "end": "22:00",
-      "title": "Orpheus",
-      "venue": "COC Haaglanden",
-      "address": "Scheveningseveer 7",
-      "price": null,
-      "tags": [
-        "Talk"
-      ],
-      "description": "Gespreksavond voor mensen met homo-, lesbische of biseksuele gevoelens in een heterorelatie.",
-      "descriptionEn": "Discussion evening for people with gay, lesbian or bi feelings in a heterosexual relationship.",
-      "url": "https://www.cochaaglanden.nl/event/orpheus-2/2026-12-16/",
-      "recurring": false,
-      "confidence": "high",
-      "community": true,
-      "organizer": "COC Haaglanden"
-    },
-    {
-      "id": "amsterdam-2026-12-17-winter-with-manoeuvre",
-      "city": "Amsterdam",
-      "date": "2026-12-17",
-      "start": "18:00",
-      "end": "19:00",
-      "title": "Winter with Manoeuvre",
-      "venue": "Singelkerk",
-      "address": "Singel 452",
-      "price": null,
-      "tags": [
-        "Muziek"
-      ],
-      "description": "Winterconcert van homomannenkoor Manoeuvre met kerst- en popliedjes.",
-      "descriptionEn": "Winter concert by gay men’s choir Manoeuvre with Christmas and pop songs.",
-      "url": "https://www.qmeet.nl/in/amsterdam/2656/winter-with-manoeuvre",
-      "recurring": false,
-      "confidence": "high",
-      "community": false,
-      "organizer": "Manoeuvre"
-    },
-    {
-      "id": "amsterdam-2026-12-17-out-in-tech-amsterdam",
-      "city": "Amsterdam",
-      "date": "2026-12-17",
-      "start": "18:00",
-      "end": "20:30",
-      "title": "Out in Tech Amsterdam",
-      "venue": "Saarein",
-      "address": "Elandsstraat 119-HS",
-      "price": null,
-      "tags": [
-        "Netwerk",
-        "Borrel"
-      ],
-      "description": "Maandelijkse afterworkborrel voor LHBTQ+ mensen in de techsector.",
-      "descriptionEn": "Monthly after-work drinks for LGBTQ+ people working in tech.",
-      "url": "https://www.qmeet.nl/in/amsterdam/724/out-in-tech-amsterdam",
-      "recurring": true,
-      "confidence": "medium",
-      "community": true,
-      "organizer": "Out in Tech"
-    },
-    {
-      "id": "utrecht-2026-12-17-kweers-on-ice",
-      "city": "Utrecht",
-      "date": "2026-12-17",
-      "start": "18:00",
-      "end": "20:00",
-      "title": "Kweers on Ice",
-      "venue": "IJsbaan Jaarbeurs",
-      "address": "Jaarbeursplein",
-      "price": "gratis",
-      "tags": [
-        "Sport"
-      ],
-      "description": "Samen schaatsen op het Jaarbeursplein, daarna door naar een café.",
-      "descriptionEn": "Ice skating together on the Jaarbeursplein, followed by drinks at a café.",
-      "url": "https://klupkweer.nl/events/schaatsen/",
-      "recurring": false,
-      "confidence": "high",
-      "community": true,
-      "organizer": "KLUP KWEER"
-    },
-    {
-      "id": "den-haag-2026-12-17-lezing-a-queer-community-in-books-met-blind-book-date",
-      "city": "Den Haag",
-      "date": "2026-12-17",
-      "start": "18:00",
-      "end": null,
-      "title": "Lezing 'A Queer Community in Books' met Blind Book Date",
-      "venue": "Bibliotheek Mariahoeve",
-      "address": null,
-      "price": null,
-      "tags": [
-        "Boeken",
-        "Talk"
-      ],
-      "description": "Lezing over queer gemeenschap in boeken met een blind book date.",
-      "descriptionEn": "Lecture on queer community in books with a blind book date.",
-      "url": "https://www.qmeet.nl/in/the-hague/2628/lecture-a-queer-community-in-books-with-blind-book-date",
-      "recurring": false,
-      "confidence": "high",
-      "community": true
-    },
-    {
-      "id": "eindhoven-2026-12-17-thursday-drinks-at-cocktailbar-mundial",
-      "city": "Eindhoven",
-      "date": "2026-12-17",
-      "start": "20:00",
-      "end": "22:00",
-      "title": "Thursday Drinks at Cocktailbar Mundial",
-      "venue": "Cocktailbar Mundial",
-      "address": "Smalle Haven 114",
-      "price": null,
-      "tags": [
-        "Borrel"
-      ],
-      "description": "Ongedwongen queer borrel op donderdagavond.",
-      "descriptionEn": "Laid-back queer drinks on Thursday evening.",
-      "url": "https://www.qmeet.nl/in/eindhoven/1112/thursday-drinks-at-cocktailbar-mundial",
-      "recurring": false,
-      "confidence": "high",
-      "community": true
-    },
-    {
-      "id": "utrecht-2026-12-18-gendercafe-christmas-dinner",
-      "city": "Utrecht",
-      "date": "2026-12-18",
-      "start": "18:15",
-      "end": "21:30",
-      "title": "Gendercafé Christmas Dinner",
-      "venue": "in de 3 Krone",
-      "address": "Oudegracht 227",
-      "price": null,
-      "tags": [
-        "Trans & nb",
-        "Eten"
-      ],
-      "description": "Kerstdiner van het Gendercafé van COC Midden-Nederland.",
-      "descriptionEn": "Christmas dinner of COC Midden-Nederland’s Gendercafé.",
-      "url": "https://www.cocmiddennederland.nl/",
-      "recurring": false,
-      "confidence": "high",
-      "community": true,
-      "organizer": "COC Midden-Nederland"
-    },
-    {
-      "id": "utrecht-2026-12-18-trans-boardgame-night",
-      "city": "Utrecht",
-      "date": "2026-12-18",
-      "start": "19:00",
-      "end": "22:00",
-      "title": "Trans Boardgame Night",
-      "venue": "De Voorkamer",
-      "address": "Kanaalstraat 225",
-      "price": null,
-      "tags": [
-        "Spelletjes",
-        "Trans & nb",
-        "Alcoholvrij"
-      ],
-      "description": "Alcoholvrije spelletjesavond van Trans Utrecht & Beyond.",
-      "descriptionEn": "Sober board game night by Trans Utrecht & Beyond.",
-      "url": "https://www.qmeet.nl/in/utrecht/2702/trans-boardgame-night",
-      "recurring": false,
-      "confidence": "high",
-      "community": true,
-      "organizer": "Trans Utrecht & Beyond"
-    },
-    {
-      "id": "rotterdam-2026-12-18-queer-the-city-4",
-      "city": "Rotterdam",
-      "date": "2026-12-18",
-      "start": "19:00",
-      "end": "22:00",
-      "title": "Queer & the City #4",
-      "venue": "Nieuwe Instituut",
-      "address": "Museumpark 25",
-      "price": "€5",
-      "tags": [
-        "Talk",
-        "Cultuur"
-      ],
-      "description": "Avond met sprekers en performances over inclusie en zorg binnen de queer community.",
-      "descriptionEn": "An evening of talks and performances on inclusion and care in the queer community.",
-      "url": "https://www.qmeet.nl/in/rotterdam/2106/queer-the-city-4-moving-around-radical-care-and-inclusion",
-      "recurring": false,
-      "confidence": "high",
-      "community": false
-    },
-    {
-      "id": "den-haag-2026-12-18-queer-vrijdag",
-      "city": "Den Haag",
-      "date": "2026-12-18",
-      "start": "20:00",
-      "end": "23:00",
-      "title": "Queer Vrijdag",
-      "venue": "COC Haaglanden",
-      "address": "Scheveningseveer 7",
-      "price": null,
-      "tags": [
-        "Borrel"
-      ],
-      "description": "Begin je weekend in het COC Café met nieuwe mensen ontmoeten.",
-      "descriptionEn": "Start your weekend at the COC Café and meet new people.",
-      "url": "https://www.cochaaglanden.nl/event/queer-vrijdag/2026-12-18/",
-      "recurring": true,
-      "confidence": "medium",
-      "community": true,
-      "organizer": "COC Haaglanden"
-    },
-    {
-      "id": "haarlem-2026-12-18-becoming",
-      "city": "Haarlem",
-      "date": "2026-12-18",
-      "start": "20:00",
-      "end": null,
-      "title": "BECOMING",
-      "venue": "Schuur",
-      "address": null,
-      "price": null,
-      "tags": [
-        "Theater",
-        "Party"
-      ],
-      "description": "Avond met theater, dialoog en feest vanuit een queer perspectief.",
-      "descriptionEn": "An evening of theatre, dialogue and party from a queer perspective.",
-      "url": "https://www.qmeet.nl/in/amsterdam/1969/becoming",
-      "recurring": false,
-      "confidence": "high",
-      "community": false,
-      "organizer": "Black Silk"
-    },
-    {
-      "id": "den-haag-2026-12-18-queer-women-speed-dating-25-40-jaar",
-      "city": "Den Haag",
-      "date": "2026-12-18",
-      "start": "20:00",
-      "end": null,
-      "title": "Queer Women Speed Dating (25-40 jaar)",
-      "venue": "Bisou Social Club",
-      "address": null,
-      "price": null,
-      "tags": [
-        "Dating",
-        "Sapphic"
-      ],
-      "description": "Speeddaten voor queer vrouwen van 25 tot 40 jaar.",
-      "descriptionEn": "Speed dating for queer women aged 25 to 40.",
-      "url": "https://www.qmeet.nl/in/the-hague/2751/queer-women-speed-dating-25-40-yrs",
-      "recurring": false,
-      "confidence": "high",
-      "community": false
-    },
-    {
-      "id": "amsterdam-2026-12-18-bring-drag-back-to-the-theatre-5-dirty-disco-bingo",
-      "city": "Amsterdam",
-      "date": "2026-12-18",
-      "start": "20:30",
-      "end": null,
-      "title": "Bring Drag Back to the Theatre #5: Dirty Disco Bingo",
-      "venue": "Plein Theater",
-      "address": null,
-      "price": null,
-      "tags": [
-        "Drag",
-        "Spelletjes"
-      ],
-      "description": "Dragbingo met discothema in Plein Theater.",
-      "descriptionEn": "Disco-themed drag bingo at Plein Theater.",
-      "url": "https://www.qmeet.nl/in/amsterdam/2078/bring-drag-back-to-the-theatre-5-dirty-disco-bingo",
-      "recurring": false,
-      "confidence": "high",
-      "community": false
-    },
-    {
-      "id": "amsterdam-2026-12-19-lgbt-history-tour-amsterdam",
-      "city": "Amsterdam",
-      "date": "2026-12-19",
-      "start": "11:00",
-      "end": "13:00",
-      "title": "LGBT History Tour Amsterdam",
-      "venue": "Homomonument",
-      "address": "Westermarkt 1",
-      "price": "€35",
-      "tags": [
-        "Wandeling",
-        "Cultuur",
-        "EN"
-      ],
-      "description": "Engelstalige wandeltour langs de queer geschiedenis van Amsterdam.",
-      "descriptionEn": "English-language walking tour through Amsterdam’s queer history.",
-      "url": "https://www.qmeet.nl/in/amsterdam/610/lgbt-history-tour-amsterdam",
-      "recurring": true,
-      "confidence": "medium",
-      "community": false
-    },
-    {
-      "id": "nijmegen-2026-12-19-litterbox-s-writing-playground-healing",
-      "city": "Nijmegen",
-      "date": "2026-12-19",
-      "start": "14:00",
-      "end": "15:30",
-      "title": "Litterbox's Writing Playground: Healing",
-      "venue": "De Klinker",
-      "address": "Van Broeckhuysenstraat 46",
-      "price": "gratis",
-      "tags": [
-        "Creatief",
-        "Boeken"
-      ],
-      "description": "Maandelijkse schrijfsessie van queer collectief Litterbox rond het thema healing.",
-      "descriptionEn": "Monthly writing session by collective Litterbox on the theme of healing.",
-      "url": "https://www.qmeet.nl/in/nijmegen/2715/litterbox-s-writing-playground-healing",
-      "recurring": true,
-      "confidence": "medium",
-      "community": true,
-      "organizer": "Litterbox"
-    },
-    {
-      "id": "eindhoven-2026-12-19-fem-vibes",
-      "city": "Eindhoven",
-      "date": "2026-12-19",
-      "start": "14:00",
-      "end": null,
-      "title": "Fem Vibes",
-      "venue": "Pand 54",
-      "address": null,
-      "price": null,
-      "tags": [
-        "Sapphic",
-        "Chill"
-      ],
-      "description": "Femme-gerichte queer middag in Pand 54.",
-      "descriptionEn": "Femme-focused queer afternoon at Pand 54.",
-      "url": "https://www.qmeet.nl/in/eindhoven/2773/fem-vibes",
-      "recurring": false,
-      "confidence": "high",
-      "community": true
-    },
-    {
-      "id": "amsterdam-2026-12-19-be-pride-winter-fest-trek-je-foutste-trui-aan",
-      "city": "Amsterdam",
-      "date": "2026-12-19",
-      "start": "17:00",
-      "end": "23:00",
-      "title": "Be Pride Winter Fest: trek je foutste trui aan!",
-      "venue": "Blend XL of Montmartre",
-      "address": null,
-      "price": "gratis",
-      "tags": [
-        "Be Pride",
-        "Borrel"
-      ],
-      "description": "Kerstborrel van Be Pride met glühwein, cadeautjesruil en foute truien.",
-      "descriptionEn": "Be Pride’s Christmas drinks with mulled wine, a gift swap and ugly sweaters.",
-      "url": "https://mijn.bepride.nl/activiteiten.php?view=app&open_id=257",
-      "recurring": false,
-      "confidence": "high",
-      "community": true,
-      "organizer": "Be Pride"
-    },
-    {
-      "id": "utrecht-2026-12-19-autiroze-borrel",
-      "city": "Utrecht",
-      "date": "2026-12-19",
-      "start": "19:00",
-      "end": "22:30",
-      "title": "AutiRoze borrel",
-      "venue": "in de 3 Krone",
-      "address": "Oudegracht 227",
-      "price": "€4",
-      "tags": [
-        "Borrel"
-      ],
-      "description": "Maandelijkse borrel voor LHBTIQ+’ers met autisme.",
-      "descriptionEn": "Monthly drinks for LGBTIQ+ people with autism.",
-      "url": "https://www.cocmiddennederland.nl/events/autiroze-borrel-3",
-      "recurring": true,
-      "confidence": "medium",
-      "community": true,
-      "organizer": "AutiRoze Utrecht"
-    },
-    {
-      "id": "rotterdam-2026-12-19-queer-poetry-nights-rotterdam",
-      "city": "Rotterdam",
-      "date": "2026-12-19",
-      "start": "19:30",
-      "end": null,
-      "title": "Queer Poetry Nights Rotterdam",
-      "venue": "Leeszaal Rotterdam West",
-      "address": "Rijnhoutplein 3",
-      "price": "gratis",
-      "tags": [
-        "Open mic",
-        "Boeken"
-      ],
-      "description": "Maandelijkse open mic voor queer poëzie en verhalen.",
-      "descriptionEn": "Monthly open mic for queer poetry and stories.",
-      "url": "https://www.qmeet.nl/in/rotterdam/553/queer-poetry-nights-rotterdam",
-      "recurring": true,
-      "confidence": "medium",
-      "community": true
-    },
-    {
-      "id": "amsterdam-2026-12-19-funhouse-xmas-edition",
-      "city": "Amsterdam",
-      "date": "2026-12-19",
-      "start": "22:00",
-      "end": "07:00",
-      "title": "FunHouse - XMas edition",
-      "venue": "WestWeelde",
-      "address": "Klonneplein 6",
-      "price": null,
-      "tags": [
-        "Party"
-      ],
-      "description": "Kersteditie van de FunHouse-feestreeks met dj’s in WestWeelde.",
-      "descriptionEn": "Christmas edition of the FunHouse party series with DJs at WestWeelde.",
-      "url": "https://www.qmeet.nl/in/amsterdam/2603/funhouse-xmas-edition",
-      "recurring": false,
-      "confidence": "high",
-      "community": false,
-      "organizer": "FunHouse"
-    },
-    {
-      "id": "utrecht-2026-12-19-winterpann",
-      "city": "Utrecht",
-      "date": "2026-12-19",
-      "start": "23:00",
-      "end": "05:00",
-      "title": "WinterPANN",
-      "venue": "TivoliVredenburg",
-      "address": "Vredenburgkade 11",
-      "price": null,
-      "tags": [
-        "Party"
-      ],
-      "description": "Wintereditie van queer feest PANN met vier areas.",
-      "descriptionEn": "Winter edition of queer party PANN with four areas.",
-      "url": "https://www.qmeet.nl/in/utrecht/401/winterpann",
-      "recurring": false,
-      "confidence": "high",
-      "community": false,
-      "organizer": "PANN"
-    },
     {
       "id": "utrecht-2026-12-20-cheery-queery-hike-nijmegen-xmas-market",
       "city": "Utrecht",
@@ -706,6 +108,27 @@
       "organizer": "COC Rotterdam"
     },
     {
+      "id": "den-haag-2026-12-20-queer-sundays-x-riot-queer-collective",
+      "city": "Den Haag",
+      "date": "2026-12-20",
+      "start": "16:00",
+      "end": null,
+      "title": "Queer Sundays x Riot Queer Collective",
+      "venue": "The Grey Space in the Middle",
+      "address": null,
+      "price": null,
+      "tags": [
+        "Chill"
+      ],
+      "description": "Queer zondagmiddag met Riot Queer Collective.",
+      "descriptionEn": "Queer Sunday afternoon with Riot Queer Collective.",
+      "url": "https://www.qmeet.nl/in/the-hague/2811/queer-sundays-x-riot-queer-collective",
+      "recurring": false,
+      "confidence": "high",
+      "community": true,
+      "organizer": "Riot Queer Collective"
+    },
+    {
       "id": "amsterdam-2026-12-20-queer-kerststal-chosen-family-extravaganza",
       "city": "Amsterdam",
       "date": "2026-12-20",
@@ -745,6 +168,26 @@
       "recurring": true,
       "confidence": "medium",
       "community": true
+    },
+    {
+      "id": "amsterdam-2026-12-20-funhouse-the-xmas-edition",
+      "city": "Amsterdam",
+      "date": "2026-12-20",
+      "start": "22:00",
+      "end": null,
+      "title": "FunHouse - The XMas Edition",
+      "venue": "WestWeelde",
+      "address": null,
+      "price": null,
+      "tags": [
+        "Party"
+      ],
+      "description": "Kerstedities van het queer feest FunHouse.",
+      "descriptionEn": "Christmas edition of the queer party FunHouse.",
+      "url": "https://www.qmeet.nl/in/amsterdam/1739/funhouse-the-xmas-edition",
+      "recurring": false,
+      "confidence": "high",
+      "community": false
     },
     {
       "id": "online-2026-12-20-vallende-sterren-de-podcast-nieuwe-aflevering",
@@ -855,6 +298,27 @@
       "organizer": "COC Haaglanden"
     },
     {
+      "id": "amsterdam-2026-12-23-queer-board-gayming-prik",
+      "city": "Amsterdam",
+      "date": "2026-12-23",
+      "start": "19:00",
+      "end": null,
+      "title": "Queer Board Gayming @ PRIK",
+      "venue": "PRIK",
+      "address": null,
+      "price": null,
+      "tags": [
+        "Spelletjes",
+        "Borrel"
+      ],
+      "description": "Queer bordspelletjesavond met drankjes in PRIK.",
+      "descriptionEn": "Queer board game night with drinks at PRIK.",
+      "url": "https://www.qmeet.nl/in/amsterdam/2783/queer-board-gayming-prik-wednesdays",
+      "recurring": false,
+      "confidence": "high",
+      "community": true
+    },
+    {
       "id": "utrecht-2026-12-24-chosen-family-holiday-potluck",
       "city": "Utrecht",
       "date": "2026-12-24",
@@ -916,6 +380,26 @@
       "confidence": "medium",
       "community": true,
       "organizer": "COC Midden-Nederland"
+    },
+    {
+      "id": "rotterdam-2026-12-25-queersmass",
+      "city": "Rotterdam",
+      "date": "2026-12-25",
+      "start": "18:00",
+      "end": null,
+      "title": "Queersmass",
+      "venue": "Bar Bocht",
+      "address": null,
+      "price": null,
+      "tags": [
+        "Borrel"
+      ],
+      "description": "Queer kerstavond in Bar Bocht.",
+      "descriptionEn": "Queer Christmas evening at Bar Bocht.",
+      "url": "https://www.qmeet.nl/in/rotterdam/2797/queersmass",
+      "recurring": false,
+      "confidence": "high",
+      "community": false
     },
     {
       "id": "den-haag-2026-12-25-queer-planet-s-community-holiday-dinner",
@@ -1021,6 +505,26 @@
       "recurring": false,
       "confidence": "high",
       "community": true
+    },
+    {
+      "id": "rotterdam-2026-12-26-ferry-xmas",
+      "city": "Rotterdam",
+      "date": "2026-12-26",
+      "start": "21:00",
+      "end": null,
+      "title": "FERRY XMAS!",
+      "venue": "Club Ferry Rotterdam",
+      "address": null,
+      "price": null,
+      "tags": [
+        "Party"
+      ],
+      "description": "Kerstfeest in Club Ferry.",
+      "descriptionEn": "Christmas party at Club Ferry.",
+      "url": "https://www.qmeet.nl/in/rotterdam/2793/ferry-xmas",
+      "recurring": false,
+      "confidence": "high",
+      "community": false
     },
     {
       "id": "nijmegen-2026-12-26-in-extase-gay-dance-party-for-men-30",
@@ -1300,6 +804,47 @@
       "organizer": "COC Haaglanden"
     },
     {
+      "id": "rotterdam-2026-12-31-queer-futures-a-new-year-s-celebration",
+      "city": "Rotterdam",
+      "date": "2026-12-31",
+      "start": "18:00",
+      "end": null,
+      "title": "Queer Futures: A New Year's Celebration!",
+      "venue": "WORM Rotterdam",
+      "address": null,
+      "price": null,
+      "tags": [
+        "Party",
+        "Cultuur"
+      ],
+      "description": "Queer nieuwjaarsviering in WORM.",
+      "descriptionEn": "Queer New Year's celebration at WORM.",
+      "url": "https://www.qmeet.nl/in/rotterdam/2784/queer-futures-a-new-year-s-celebration",
+      "recurring": false,
+      "confidence": "high",
+      "community": false
+    },
+    {
+      "id": "rotterdam-2026-12-31-ferry-new-year-s-eve-party",
+      "city": "Rotterdam",
+      "date": "2026-12-31",
+      "start": "21:30",
+      "end": null,
+      "title": "FERRY New Year's Eve Party",
+      "venue": "Club Ferry Rotterdam",
+      "address": null,
+      "price": null,
+      "tags": [
+        "Party"
+      ],
+      "description": "Oudejaarsfeest in Club Ferry.",
+      "descriptionEn": "New Year's Eve party at Club Ferry.",
+      "url": "https://www.qmeet.nl/in/rotterdam/2794/ferry-new-year-s-eve-party",
+      "recurring": false,
+      "confidence": "high",
+      "community": false
+    },
+    {
       "id": "groningen-2026-12-31-new-years-party-2027",
       "city": "Groningen",
       "date": "2026-12-31",
@@ -1343,6 +888,26 @@
       "organizer": "COC Haaglanden"
     },
     {
+      "id": "amsterdam-2027-01-02-pink-giants-iii",
+      "city": "Amsterdam",
+      "date": "2027-01-02",
+      "start": "10:00",
+      "end": null,
+      "title": "Pink Giants III",
+      "venue": "IHLIA-plein (OBA Oosterdok)",
+      "address": null,
+      "price": null,
+      "tags": [
+        "Cultuur"
+      ],
+      "description": "Activiteit op het IHLIA-plein in de OBA Oosterdok.",
+      "descriptionEn": "Activity at the IHLIA square in OBA Oosterdok.",
+      "url": "https://www.qmeet.nl/in/amsterdam/2782/pink-giants-iii",
+      "recurring": false,
+      "confidence": "high",
+      "community": true
+    },
+    {
       "id": "den-haag-2027-01-02-jam-sessie",
       "city": "Den Haag",
       "date": "2027-01-02",
@@ -1362,6 +927,26 @@
       "confidence": "medium",
       "community": true,
       "organizer": "COC Haaglanden"
+    },
+    {
+      "id": "amsterdam-2027-01-03-queer-new-year-s-dive",
+      "city": "Amsterdam",
+      "date": "2027-01-03",
+      "start": "12:00",
+      "end": null,
+      "title": "Queer New Year's Dive",
+      "venue": "Centraal Station",
+      "address": null,
+      "price": null,
+      "tags": [
+        "Sport"
+      ],
+      "description": "Queer nieuwjaarsduik in Amsterdam.",
+      "descriptionEn": "Queer New Year's dive in Amsterdam.",
+      "url": "https://www.qmeet.nl/in/amsterdam/2808/queer-new-year-s-dive",
+      "recurring": false,
+      "confidence": "high",
+      "community": true
     },
     {
       "id": "den-haag-2027-01-03-zilveruitjes",
@@ -1404,6 +989,27 @@
       "recurring": true,
       "confidence": "medium",
       "community": true
+    },
+    {
+      "id": "nijmegen-2027-01-03-ladies-party-nijmegen",
+      "city": "Nijmegen",
+      "date": "2027-01-03",
+      "start": "15:00",
+      "end": null,
+      "title": "Ladies Party Nijmegen",
+      "venue": "Roomsch Leven",
+      "address": null,
+      "price": null,
+      "tags": [
+        "Party",
+        "Sapphic"
+      ],
+      "description": "Feest voor vrouwen in Nijmegen.",
+      "descriptionEn": "Party for women in Nijmegen.",
+      "url": "https://www.qmeet.nl/in/nijmegen/1905/ladies-party-nijmegen",
+      "recurring": false,
+      "confidence": "high",
+      "community": false
     },
     {
       "id": "online-2027-01-03-vallende-sterren-de-podcast-nieuwe-aflevering",
@@ -1575,6 +1181,27 @@
       "organizer": "ICONIC"
     },
     {
+      "id": "amsterdam-2027-01-09-queer-improv-jam",
+      "city": "Amsterdam",
+      "date": "2027-01-09",
+      "start": "10:30",
+      "end": null,
+      "title": "Queer Improv Jam",
+      "venue": "LOLA Lijn Buurtkamer",
+      "address": null,
+      "price": null,
+      "tags": [
+        "Creatief",
+        "Theater"
+      ],
+      "description": "Improvisatiesessie voor queer mensen.",
+      "descriptionEn": "Improv jam session for queer people.",
+      "url": "https://www.qmeet.nl/in/amsterdam/2786/queer-improv-jam",
+      "recurring": false,
+      "confidence": "high",
+      "community": true
+    },
+    {
       "id": "eindhoven-2027-01-09-anders-als-die-andern",
       "city": "Eindhoven",
       "date": "2027-01-09",
@@ -1615,6 +1242,27 @@
       "confidence": "medium",
       "community": true,
       "organizer": "COC Haaglanden"
+    },
+    {
+      "id": "amsterdam-2027-01-09-homohop",
+      "city": "Amsterdam",
+      "date": "2027-01-09",
+      "start": "23:00",
+      "end": null,
+      "title": "HomoHop",
+      "venue": "Melkweg",
+      "address": null,
+      "price": null,
+      "tags": [
+        "Party",
+        "Muziek"
+      ],
+      "description": "Queer hiphopfeest in de Melkweg.",
+      "descriptionEn": "Queer hip-hop party at Melkweg.",
+      "url": "https://www.qmeet.nl/in/amsterdam/2779/homohop",
+      "recurring": false,
+      "confidence": "high",
+      "community": false
     },
     {
       "id": "den-haag-2027-01-10-ooxo-voor-queers-met-een-beperking",
@@ -1681,6 +1329,47 @@
       "confidence": "medium",
       "community": false,
       "organizer": "Vallende Sterren"
+    },
+    {
+      "id": "amsterdam-2027-01-11-trans-swimming",
+      "city": "Amsterdam",
+      "date": "2027-01-11",
+      "start": "13:00",
+      "end": null,
+      "title": "Trans Swimming",
+      "venue": "Amsterdam",
+      "address": null,
+      "price": null,
+      "tags": [
+        "Sport",
+        "Trans & nb"
+      ],
+      "description": "Zwemmen voor transpersonen.",
+      "descriptionEn": "Swimming session for trans people.",
+      "url": "https://www.qmeet.nl/in/amsterdam/542/trans-swimming",
+      "recurring": false,
+      "confidence": "high",
+      "community": true
+    },
+    {
+      "id": "amsterdam-2027-01-11-from-bystander-to-ally-workshop",
+      "city": "Amsterdam",
+      "date": "2027-01-11",
+      "start": "19:00",
+      "end": null,
+      "title": "From Bystander to Ally Workshop",
+      "venue": "RITA Community Center",
+      "address": null,
+      "price": null,
+      "tags": [
+        "Talk"
+      ],
+      "description": "Workshop over van omstander naar bondgenoot worden.",
+      "descriptionEn": "Workshop on moving from bystander to ally.",
+      "url": "https://www.qmeet.nl/in/amsterdam/2788/from-bystander-to-ally-workshop",
+      "recurring": false,
+      "confidence": "high",
+      "community": true
     },
     {
       "id": "amsterdam-2027-01-12-collectief-fakt-omelas",
@@ -1788,6 +1477,26 @@
       "community": true
     },
     {
+      "id": "amsterdam-2027-01-15-tortelen",
+      "city": "Amsterdam",
+      "date": "2027-01-15",
+      "start": "19:30",
+      "end": null,
+      "title": "Tortelen",
+      "venue": "KLUP",
+      "address": null,
+      "price": null,
+      "tags": [
+        "Eten"
+      ],
+      "description": "Gezamenlijk tortelen bij KLUP.",
+      "descriptionEn": "Making tortellini together at KLUP.",
+      "url": "https://www.qmeet.nl/in/amsterdam/2584/tortelen",
+      "recurring": false,
+      "confidence": "high",
+      "community": true
+    },
+    {
       "id": "den-haag-2027-01-15-queer-vrijdag",
       "city": "Den Haag",
       "date": "2027-01-15",
@@ -1851,6 +1560,26 @@
       "organizer": "FLUID"
     },
     {
+      "id": "amsterdam-2027-01-17-queer-clothing-swap",
+      "city": "Amsterdam",
+      "date": "2027-01-17",
+      "start": "14:00",
+      "end": null,
+      "title": "Queer Clothing Swap",
+      "venue": "We Are Queer",
+      "address": null,
+      "price": null,
+      "tags": [
+        "Markt"
+      ],
+      "description": "Queer kledingruil bij We Are Queer.",
+      "descriptionEn": "Queer clothing swap at We Are Queer.",
+      "url": "https://www.qmeet.nl/in/amsterdam/2761/queer-clothing-swap",
+      "recurring": false,
+      "confidence": "high",
+      "community": true
+    },
+    {
       "id": "den-haag-2027-01-17-zilveruitjes",
       "city": "Den Haag",
       "date": "2027-01-17",
@@ -1893,6 +1622,48 @@
       "confidence": "high",
       "community": true,
       "organizer": "Roze Stadsdorp Amsterdam"
+    },
+    {
+      "id": "amsterdam-2027-01-17-dyke-march-amsterdam-book-club-taiwan-travelogue",
+      "city": "Amsterdam",
+      "date": "2027-01-17",
+      "start": "16:00",
+      "end": null,
+      "title": "Dyke March Amsterdam Book Club: Taiwan Travelogue",
+      "venue": "NieuwLand",
+      "address": null,
+      "price": null,
+      "tags": [
+        "Boeken",
+        "Sapphic"
+      ],
+      "description": "Boekenclub van Dyke March Amsterdam.",
+      "descriptionEn": "Book club by Dyke March Amsterdam.",
+      "url": "https://www.qmeet.nl/in/amsterdam/2775/dyke-march-amsterdam-book-club-taiwan-travelogue",
+      "recurring": false,
+      "confidence": "high",
+      "community": true,
+      "organizer": "Dyke March Amsterdam"
+    },
+    {
+      "id": "utrecht-2027-01-17-happy-new-queer-utrecht",
+      "city": "Utrecht",
+      "date": "2027-01-17",
+      "start": "16:00",
+      "end": null,
+      "title": "Happy New Queer Utrecht",
+      "venue": "Poppodium EKKO",
+      "address": null,
+      "price": null,
+      "tags": [
+        "Borrel"
+      ],
+      "description": "Queer nieuwjaarsreceptie in Utrecht.",
+      "descriptionEn": "Queer New Year's reception in Utrecht.",
+      "url": "https://www.qmeet.nl/in/utrecht/2781/happy-new-queer-utrecht",
+      "recurring": false,
+      "confidence": "high",
+      "community": true
     },
     {
       "id": "amsterdam-2027-01-17-queer-community-dinner",
